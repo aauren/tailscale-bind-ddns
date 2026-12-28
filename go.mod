@@ -1,6 +1,6 @@
 module github.com/aauren/tailscale-bind-ddns
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/miekg/dns v1.1.73

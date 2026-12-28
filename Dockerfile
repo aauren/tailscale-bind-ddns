@@ -1,4 +1,4 @@
-ARG BUILDTIME_BASE=golang:1.27.3-alpine
+ARG BUILDTIME_BASE=golang:1.27.5-alpine
 ARG RUNTIME_BASE=gcr.io/distroless/static-debian13
 
 # Build stage

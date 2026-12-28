@@ -20,9 +20,9 @@ permissions:
   contents: write
 
 env:
-  BUILDTIME_BASE: "golang:1.27.3-alpine"
+  BUILDTIME_BASE: "golang:1.27.5-alpine"
   RUNTIME_BASE: "gcr.io/distroless/static-debian13"
-  GO_VERSION: "~1.27.3"
+  GO_VERSION: "~1.27.5"
   GO_CACHE: "/home/runner/.cache/go-build"
   GO_MOD_CACHE: "/home/runner/go/pkg/mod"
 
